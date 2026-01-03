@@ -6,7 +6,7 @@ Think low-level, Code high-level
 - 🚀 I'm currently working on exciting projects.
 - 🤝 I'm looking to collaborate on Web Applications.
 - 🎭 Fun fact: I love coding and problem-solving!
-- 📧 You can mail me here [devendrasabbavarapu31@gmail.com@gmail.com](mailto:devendrasabbavarapu31@gmail.com)
+- 📧 You can mail me here [devendrasabbavarapu31@gmail.com](mailto:devendrasabbavarapu31@gmail.com)
 - 🌐 You can check my [portfolio](https://your-portfolio-link.com)
 - 📄 View my [Resume](https://your-resume-link.com)
 
