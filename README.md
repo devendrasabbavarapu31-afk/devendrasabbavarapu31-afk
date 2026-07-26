@@ -7,7 +7,7 @@ Think low-level, Code high-level
 - 🤝 I'm looking to collaborate on Web Applications.
 - 🎭 Fun fact: I love coding and problem-solving!
 - 📧 You can mail me here [devendrasabbavarapu31@gmail.com](mailto:devendrasabbavarapu31@gmail.com)
-- 🌐 You can check my [portfolio](https://your-portfolio-link.com)
+- 🌐 You can check my [portfolio](https://devendraportifolio.vercel.app/)
 - 📄 View my [Resume](https://your-resume-link.com)
 
 ## 🔗 Socials:
@@ -17,8 +17,8 @@ Think low-level, Code high-level
 ### ✅ Known Technologies:
 ![HTML5](https://img.shields.io/badge/HTML5-E34F26?style=for-the-badge&logo=html5&logoColor=white)
 ![CSS3](https://img.shields.io/badge/CSS3-1572B6?style=for-the-badge&logo=css3&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
-![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
+![PYTHON](https://img.shields.io/badge/JavaScript-F7DF1E?style=for-the-badge&logo=javascript&logoColor=black)
+![SQL](https://img.shields.io/badge/MongoDB-47A248?style=for-the-badge&logo=mongodb&logoColor=white)
 
 ### 📖 Learning / To Learn:
 ![React](https://img.shields.io/badge/React-61DAFB?style=for-the-badge&logo=react&logoColor=black)
